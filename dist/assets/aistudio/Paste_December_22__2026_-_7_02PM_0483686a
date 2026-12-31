@@ -1,0 +1,936 @@
+# TONETRAIL — COMPLETE LEGAL, PRIVACY, SECURITY & DATA PROTECTION SYSTEM
+
+## PROJECT OVERVIEW
+
+You are working on ToneTrail, an existing music application powered by Firebase.
+
+Your task is to implement a complete, professional legal, privacy, account protection, and data security system throughout the existing application.
+
+This is not simply a request to create a Privacy Policy and Terms of Service page.
+
+You must inspect the existing codebase, understand its architecture, identify every type of user information being collected or stored, and implement appropriate legal documentation and technical protections.
+
+### Existing application details
+
+- Application: ToneTrail
+- Backend: Firebase
+- Authentication: User accounts and login are supported.
+- Data: Liked songs, playlists, favorites, listening activity, profiles, and other music-related preferences.
+- Sharing: Users can optionally make certain profiles or playlists public.
+- Audience: General audience.
+- Platform: Preserve the existing platform, framework, UI, and architecture.
+
+## CRITICAL DEVELOPMENT RULES
+
+1. Do not rebuild ToneTrail from scratch.
+2. Do not remove or damage existing music functionality.
+3. Do not redesign the existing application.
+4. Preserve the existing visual identity, colors, typography, navigation, and components.
+5. Integrate all new functionality naturally into the current application.
+6. Do not invent privacy practices or claim protections exist when they have not been implemented.
+7. Do not invent business addresses, legal company names, contact emails, or other legal information.
+8. Identify missing information and create clearly marked configuration placeholders.
+9. Do not deploy untested Firebase security rules.
+10. Do not expose Firebase Admin credentials, service-account credentials, private API keys, or secrets in frontend code.
+
+---
+
+# PART 1 — COMPLETE APPLICATION PRIVACY AUDIT
+
+Before making modifications, inspect the entire existing project.
+
+Identify:
+
+- Firebase Authentication configuration.
+- Cloud Firestore usage.
+- Firebase Realtime Database usage, if any.
+- Firebase Storage usage.
+- Firebase Cloud Functions.
+- Firebase Analytics.
+- Crash reporting.
+- Third-party APIs.
+- Music metadata providers.
+- External authentication providers.
+- Cookies and browser storage.
+- Local storage and session storage.
+- User profile information.
+- Liked songs.
+- Favorite artists.
+- Saved albums.
+- Playlists.
+- Recently played songs.
+- Listening history.
+- Search history.
+- Public profiles.
+- Shared playlists.
+- User-generated content.
+- Account preferences.
+- Device information.
+- Any other personal information.
+
+Create a complete data inventory.
+
+For every data type, document:
+
+- What information is collected.
+- Why it is collected.
+- Where it is stored.
+- Whether it is publicly accessible.
+- Whether third-party services receive it.
+- How long it is retained.
+- How it can be deleted.
+
+Do not assume that every Firebase service is enabled. Inspect the actual application.
+
+Create:
+
+`docs/PRIVACY_DATA_INVENTORY.md`
+
+This document must describe the actual information practices discovered during the audit.
+
+# PART 2 — PRIVACY POLICY
+
+Create a professional Privacy Policy page.
+
+Route:
+
+`/privacy-policy`
+
+The page must be accessible without signing in.
+
+Include the following sections:
+
+### 1. Introduction
+Explain what ToneTrail is and how the Privacy Policy applies to the application.
+
+### 2. Information We Collect
+Explain the categories of information ToneTrail actually collects.
+
+Potential categories include:
+
+- Account information.
+- Email address.
+- Display name.
+- Profile image, if supported.
+- Liked songs.
+- Favorite artists.
+- Saved albums.
+- User-created playlists.
+- Listening history, if collected.
+- Search activity, if collected.
+- Account preferences.
+- Device and technical information.
+- Diagnostic information.
+
+Only include categories that actually apply.
+
+### 3. How We Use Information
+
+Explain that information may be used to:
+
+- Create and maintain accounts.
+- Save liked songs.
+- Synchronize playlists.
+- Maintain music preferences.
+- Enable optional sharing.
+- Provide music discovery features.
+- Improve application performance.
+- Protect accounts.
+- Prevent abuse.
+- Respond to support requests.
+
+### 4. Firebase and Third-Party Services
+
+Clearly disclose Firebase and Google services actually used by ToneTrail.
+
+Explain that certain information is processed by service providers to operate the application.
+
+Identify other third-party providers only after inspecting the project.
+
+Do not claim that ToneTrail never shares information if Firebase or other providers process it.
+
+### 5. Public and Private Information
+
+Explain that:
+
+- Private playlists are visible only to their owners.
+- Private profiles are not publicly accessible.
+- Users can optionally enable public sharing where supported.
+- Public playlists and profiles may be visible to other people.
+- Shared links may allow other people to access the information they reference.
+- Users can change sharing settings.
+- Previously copied or independently saved public information may not be recoverable.
+
+Implement the corresponding controls in the actual application.
+
+### 6. Data Storage and Security
+
+Explain the security measures actually implemented.
+
+Never promise perfect security or claim that information is impossible to access.
+
+### 7. Data Retention
+
+Explain how long information is retained and what happens when an account is deleted.
+
+Do not invent retention periods.
+
+### 8. User Rights
+
+Explain the available methods for users to:
+
+- Access their information.
+- Update their information.
+- Export their information.
+- Delete their information.
+- Change sharing preferences.
+- Request privacy assistance.
+
+### 9. Cookies and Local Storage
+
+Disclose cookies, browser storage, analytics, and similar technologies according to actual implementation.
+
+### 10. Children's Privacy
+
+ToneTrail is intended for a general audience, not specifically for children under 13.
+
+Do not claim that this automatically eliminates all children's privacy obligations.
+
+If ToneTrail obtains actual knowledge that it is collecting personal information from children under 13, implement an appropriate compliance process before continuing collection.
+
+Do not collect unnecessary birth dates or sensitive age information.
+
+### 11. International Users
+
+Explain relevant international data-processing arrangements only after reviewing the actual services and applicable requirements.
+
+### 12. Policy Changes
+
+Explain that the Privacy Policy may change and that significant changes will be communicated appropriately.
+
+### 13. Contact Information
+
+Create configurable contact information.
+
+Use placeholders until verified:
+
+`[PRIVACY CONTACT EMAIL]`
+
+Never invent a working email address.
+
+---
+
+# PART 3 — TERMS OF SERVICE
+
+Create:
+
+`/terms-of-service`
+
+Make this page accessible without authentication.
+
+Include:
+
+1. Acceptance of Terms.
+2. Description of ToneTrail.
+3. Eligibility and account requirements.
+4. Account responsibilities.
+5. Account security.
+6. User-created playlists and content.
+7. Public and private sharing.
+8. Acceptable use.
+9. Prohibited activities.
+10. Intellectual property.
+11. Music licensing and copyright.
+12. Third-party services.
+13. Account suspension and termination.
+14. Service availability.
+15. Disclaimers.
+16. Limitation of liability.
+17. Changes to the Terms.
+18. Contact information.
+19. Governing law and dispute provisions, subject to appropriate legal review.
+
+### Music copyright requirements
+
+ToneTrail must not imply that users own music simply because they can like, save, or add songs to playlists.
+
+Explain the distinction between:
+
+- Song metadata.
+- Music streaming.
+- Music files.
+- User-created playlists.
+- Licensed third-party music services.
+
+Do not claim that ToneTrail has music distribution or streaming rights unless those rights actually exist.
+
+Do not implement unauthorized music downloading or copying functionality.
+
+Any user-generated content must remain subject to applicable copyright requirements.
+
+Do not insert unenforceable or misleading legal language.
+
+---
+
+# PART 4 — FIREBASE SECURITY HARDENING
+
+This is one of the most important parts of the project.
+
+Inspect the existing Firebase configuration and secure every service actually used.
+
+## A. Firebase Authentication
+
+Implement or verify:
+
+- Secure account creation.
+- Secure login.
+- Logout.
+- Password reset.
+- Email verification where appropriate.
+- Account recovery.
+- Session management.
+- Protection against unauthorized account access.
+- Appropriate error handling.
+- Account deletion and reauthentication where required.
+
+Never store plaintext passwords.
+
+Use Firebase Authentication's established credential-management functionality.
+
+Do not create a custom password storage system.
+
+## B. Cloud Firestore Security Rules
+
+Inspect all collections and documents.
+
+Create strict, production-oriented rules.
+
+Requirements:
+
+- Users may access their own private information.
+- Users cannot access another person's private liked songs.
+- Users cannot modify another person's playlists.
+- Users cannot change another user's profile.
+- Users cannot impersonate administrators.
+- Users cannot grant themselves administrative privileges.
+- Users cannot overwrite ownership fields.
+- Public information is readable only when explicitly configured as public.
+- Public visibility must never automatically grant write permissions.
+- Sharing permissions must be validated on the server side through Firebase Security Rules.
+
+Use authenticated UID checks.
+
+Validate document ownership, field types, allowed fields, and permitted changes.
+
+Do not use broad rules such as:
+
+`allow read, write: if true;`
+
+Do not use blanket authenticated-user permissions for private user data.
+
+## C. Firebase Storage Security Rules
+
+If Firebase Storage is used:
+
+- Restrict private files to their owners.
+- Validate file types.
+- Set appropriate upload size limits.
+- Prevent unauthorized file replacement.
+- Prevent unauthorized file deletion.
+- Protect profile images and other private assets.
+- Restrict public file access to intentionally public content.
+
+## D. Firebase App Check
+
+Evaluate Firebase App Check.
+
+Implement it where supported and appropriate to help prevent unauthorized clients from abusing Firebase resources.
+
+Use a staged rollout:
+
+1. Configure the appropriate provider.
+2. Test legitimate clients.
+3. Monitor verification failures.
+4. Enable enforcement only after confirming legitimate application traffic works.
+
+App Check is an additional protection, not a replacement for authentication or security rules.
+
+## E. Firebase Cloud Functions
+
+If Cloud Functions are used:
+
+- Validate authentication.
+- Validate incoming data.
+- Check resource ownership.
+- Restrict administrative operations.
+- Protect privileged operations.
+- Apply appropriate rate limits.
+- Avoid exposing sensitive errors.
+- Keep privileged credentials server-side.
+
+Remember that Firebase Admin SDK operations bypass Firebase Security Rules.
+
+Implement independent authorization checks in trusted server-side code.
+
+## F. API and Configuration Protection
+
+Inspect all environment variables and configuration files.
+
+Never expose:
+
+- Firebase service-account private keys.
+- Admin SDK credentials.
+- Private API keys.
+- Payment secrets.
+- Private third-party tokens.
+- Administrative access credentials.
+
+Firebase web configuration values are not equivalent to private service-account credentials. Protect actual secrets and enforce access through the appropriate security controls.
+
+---
+
+# PART 5 — PRIVACY SETTINGS CENTER
+
+Add a dedicated Privacy section to the existing account settings.
+
+Route:
+
+`/settings/privacy`
+
+Use the existing ToneTrail design system.
+
+Include:
+
+### Privacy dashboard
+
+Display:
+
+- Account email.
+- Profile visibility.
+- Playlist sharing defaults.
+- Available privacy controls.
+- Data export status.
+- Account deletion options.
+
+### Profile visibility
+
+Allow users to choose:
+
+- Private profile.
+- Public profile.
+
+Default:
+
+Private.
+
+### Playlist visibility
+
+Allow users to choose:
+
+- Private playlist.
+- Public playlist.
+
+Default:
+
+Private.
+
+Allow users to change visibility at any time.
+
+Make sure the backend enforces the setting, not just the interface.
+
+### Listening history
+
+If ToneTrail stores listening history, provide appropriate controls to manage or delete it.
+
+Do not add listening-history collection if the app does not already need it.
+
+### Privacy preferences
+
+Provide controls for applicable optional analytics and personalization features.
+
+Do not offer fake consent switches.
+
+Every setting must actually affect data collection or processing.
+
+### Account information
+
+Provide access to account information and a way to update supported profile details.
+
+---
+
+# PART 6 — DOWNLOAD MY DATA
+
+Add a feature:
+
+`Download My Data`
+
+Users should be able to export the information associated with their account.
+
+Include applicable information such as:
+
+- Account profile.
+- Liked songs.
+- Favorite artists.
+- Saved albums.
+- Playlists.
+- Playlist tracks.
+- Listening history, if stored.
+- Privacy settings.
+- Account preferences.
+
+Export as JSON, with an optional readable format if practical.
+
+Requirements:
+
+- Authenticate the user.
+- Verify ownership.
+- Export only the requesting user's information.
+- Do not include internal administrative information.
+- Do not include other users' private data.
+- Handle large exports safely.
+- Provide a clear download action.
+- Avoid placing exported information in public storage.
+
+Do not claim the export contains information that cannot actually be retrieved.
+
+---
+
+# PART 7 — DELETE MY ACCOUNT
+
+Create a complete account deletion system.
+
+Route:
+
+`/settings/delete-account`
+
+Add a clearly labeled Delete Account button.
+
+Before deletion:
+
+- Explain the consequences.
+- Require explicit confirmation.
+- Require recent authentication or reauthentication when appropriate.
+- Warn users that deletion may be irreversible.
+
+When confirmed, perform a complete deletion workflow.
+
+Delete applicable:
+
+- Firebase Authentication account.
+- Firestore user profile.
+- Liked songs.
+- Favorites.
+- User-owned playlists.
+- Listening history.
+- User preferences.
+- Private user files.
+- Other user-owned records.
+- Associated user-generated content where deletion is appropriate.
+
+For publicly shared playlists, ensure the deleted user's account and private information are removed and public access is revoked.
+
+Do not accidentally delete shared content belonging to other users.
+
+Use trusted server-side deletion logic for resources that cannot safely be deleted by the client.
+
+Implement a reliable deletion process for large collections and associated Firebase resources.
+
+If deletion is asynchronous:
+
+- Clearly communicate the status.
+- Prevent new unauthorized access while deletion is pending.
+- Retry failed cleanup operations safely.
+- Record only the minimum operational information needed to complete deletion.
+- Remove temporary deletion records when no longer needed.
+
+Do not report deletion as successful until the required operations have completed.
+
+---
+
+# PART 8 — COOKIE AND TRACKING TRANSPARENCY
+
+Audit the application for:
+
+- Cookies.
+- Local storage.
+- Session storage.
+- Analytics.
+- Advertising trackers.
+- Crash reporting.
+- External tracking scripts.
+
+Only create consent controls for technologies that actually require them.
+
+If optional analytics or advertising technologies exist, implement appropriate consent and preference management.
+
+Do not block essential authentication or application functionality unnecessarily.
+
+Do not add advertising trackers or analytics SDKs just to populate this section.
+
+Create a cookie information page if applicable.
+
+---
+
+# PART 9 — ACCOUNT AND SESSION SECURITY
+
+Implement sensible protections against:
+
+- Brute-force login attempts.
+- Credential abuse.
+- Account enumeration.
+- Unauthorized access.
+- Session misuse.
+- Automated spam.
+- Malicious user input.
+- Privilege escalation.
+
+Use Firebase's available authentication and abuse-protection mechanisms.
+
+Additional requirements:
+
+- Validate user input.
+- Escape user-generated text where rendered.
+- Avoid cross-site scripting.
+- Protect sensitive operations.
+- Apply rate limiting to expensive server-side operations.
+- Avoid logging passwords, authentication tokens, or private credentials.
+- Provide clear but non-revealing authentication errors.
+
+Do not add unnecessary security friction to ordinary music listening.
+
+---
+
+# PART 10 — OPTIONAL SHARING SYSTEM SECURITY
+
+Because ToneTrail supports optional sharing, implement a proper permission model.
+
+Each profile and playlist must have a clearly defined visibility state.
+
+Suggested structure:
+
+- `private`
+- `public`
+
+Only implement additional sharing states if existing functionality requires them.
+
+Requirements:
+
+1. New playlists default to private.
+2. Users explicitly enable public sharing.
+3. Private playlists cannot be accessed through guessed URLs.
+4. Public playlists are read-only to visitors.
+5. Only the owner can edit or delete their playlists.
+6. Owners can revoke public access.
+7. Shared links cannot grant administrative privileges.
+8. Users cannot modify another person's sharing settings.
+9. Deleting an account revokes associated public access.
+10. Public content must not expose private account information.
+
+Test direct URL access, not just the normal interface.
+
+---
+
+# PART 11 — LEGAL PAGE DESIGN
+
+Create a consistent legal center that looks like a natural part of ToneTrail.
+
+Routes:
+
+- `/privacy-policy`
+- `/terms-of-service`
+- `/security`
+- `/data-deletion`
+- `/contact`
+
+### Design requirements
+
+- Reuse existing ToneTrail styling.
+- Responsive desktop and mobile layouts.
+- Readable typography.
+- Clear headings.
+- Proper spacing.
+- Accessible navigation.
+- Last updated date.
+- Table of contents for long documents.
+- Internal section navigation.
+- Consistent footer links.
+
+Add links to Privacy Policy and Terms of Service in:
+
+- Application footer.
+- Registration screen.
+- Login screen.
+- Account settings.
+
+During registration, provide clear access to the Terms and Privacy Policy.
+
+Record acceptance of the applicable Terms version when users register.
+
+Do not treat opening a policy as proof of consent.
+
+If material Terms changes require renewed acceptance, implement a versioned acceptance flow.
+
+Do not force users to accept unrelated optional analytics or marketing processing as a condition of using the music application.
+
+---
+
+# PART 12 — SECURITY PAGE
+
+Create:
+
+`/security`
+
+Explain ToneTrail's security practices honestly.
+
+Potential sections:
+
+- Account protection.
+- Firebase infrastructure.
+- Private playlist protection.
+- Public sharing controls.
+- Data handling.
+- Security updates.
+- Reporting security vulnerabilities.
+
+Create a configurable security contact:
+
+`[SECURITY CONTACT EMAIL]`
+
+Never invent a security email.
+
+Do not publish internal infrastructure details, private endpoints, database paths, credentials, or exploitable technical information.
+
+Do not claim certifications, audits, encryption configurations, or compliance standards that have not been verified.
+
+---
+
+# PART 13 — CONTACT AND PRIVACY REQUESTS
+
+Create:
+
+`/contact`
+
+Provide an appropriate way to contact ToneTrail regarding:
+
+- General support.
+- Privacy questions.
+- Account problems.
+- Data deletion.
+- Security concerns.
+- Copyright complaints.
+
+Use configurable contact information.
+
+If a contact form is implemented:
+
+- Validate inputs.
+- Protect against spam.
+- Avoid collecting unnecessary personal information.
+- Store submissions securely.
+- Restrict access to authorized administrators.
+- Avoid exposing submitted messages publicly.
+
+---
+
+# PART 14 — AUTOMATED SECURITY TESTING
+
+Create comprehensive tests for Firebase security rules.
+
+Use the Firebase Local Emulator Suite where applicable.
+
+Test at least the following scenarios.
+
+### Authentication tests
+
+- Logged-out users cannot access private user data.
+- Logged-in users can access their own permitted information.
+- Users cannot impersonate other users.
+- Unverified accounts cannot access resources that require verification, if verification is required.
+
+### Firestore tests
+
+- User A cannot read User B's private playlists.
+- User A cannot edit User B's liked songs.
+- User A cannot delete User B's account data.
+- User A cannot change User B's profile visibility.
+- Public playlists can be read according to their permissions.
+- Public playlists cannot be modified by visitors.
+- Private playlists remain inaccessible to visitors.
+
+### Storage tests
+
+- Users cannot access another user's private files.
+- Unauthorized uploads are rejected.
+- Unauthorized deletion is rejected.
+- File restrictions are enforced.
+
+### Sharing tests
+
+- New playlists are private by default.
+- Changing a playlist to public enables the intended read access.
+- Changing it back to private revokes public access.
+- Sharing never grants editing permissions to visitors.
+
+### Account deletion tests
+
+- User records are removed.
+- Associated files are removed.
+- Shared access is revoked.
+- Other users' data remains intact.
+- Failed cleanup operations can be retried.
+
+Include automated regression tests.
+
+Do not merely create test files. Run them and report actual results.
+
+---
+
+# PART 15 — DOCUMENTATION AND MAINTENANCE
+
+Create:
+
+`docs/SECURITY_OVERVIEW.md`
+
+Document:
+
+- Firebase services used.
+- Authentication configuration.
+- Firestore security architecture.
+- Storage rules.
+- App Check configuration.
+- Server-side authorization.
+- Account deletion architecture.
+- Security testing procedures.
+
+Create:
+
+`docs/PRIVACY_POLICY_MAINTENANCE.md`
+
+Document:
+
+- Data collected.
+- Third-party service inventory.
+- Data retention practices.
+- Privacy contact configuration.
+- How to update the policy.
+- How to review new features for privacy implications.
+
+Create:
+
+`docs/SECURITY_INCIDENT_RESPONSE.md`
+
+Include a practical process for:
+
+1. Identifying a possible security incident.
+2. Containing unauthorized access.
+3. Preserving relevant evidence securely.
+4. Assessing affected information.
+5. Determining applicable notification requirements.
+6. Notifying affected users or authorities when legally required.
+7. Correcting the vulnerability.
+8. Reviewing and documenting the incident.
+
+---
+
+# PART 16 — PERFORMANCE AND BACKWARD COMPATIBILITY
+
+All new functionality must work with the existing ToneTrail application.
+
+Do not unnecessarily:
+
+- Rewrite existing music components.
+- Replace the current Firebase project.
+- Change existing authentication providers.
+- Rebuild the playlist system.
+- Modify the music player.
+- Change the current navigation design.
+- Add expensive background processes.
+- Introduce unnecessary third-party dependencies.
+
+Use the existing architecture wherever possible.
+
+Make privacy settings and security checks efficient.
+
+Avoid loading the entire user's music library just to display a privacy settings page.
+
+---
+
+# PART 17 — FINAL PRODUCTION AUDIT
+
+Before considering the work complete, perform a complete audit.
+
+Check:
+
+- Privacy Policy accurately reflects actual data collection.
+- Terms of Service accurately describe the product.
+- Firebase rules protect private user data.
+- Public sharing works as intended.
+- Account deletion works.
+- Data export works.
+- Authentication works.
+- Security tests pass.
+- Legal pages work on mobile.
+- No private credentials are exposed.
+- No existing music functionality is broken.
+- No fake privacy controls exist.
+- No unverified legal claims exist.
+
+Search the codebase for dangerous Firebase rules and insecure patterns.
+
+Specifically identify:
+
+- Unrestricted database access.
+- Unrestricted Storage access.
+- Client-side administrator checks without backend authorization.
+- Exposed service-account credentials.
+- Public access to private user records.
+- Unprotected administrative functions.
+- Missing ownership checks.
+
+Do not deploy new security rules or destructive migrations without testing and confirming that existing legitimate application functionality remains compatible.
+
+If something cannot be completed because configuration, credentials, or legal business information is missing, document exactly what is missing.
+
+---
+
+# FINAL DELIVERABLES
+
+At the end of the implementation, provide a detailed report containing:
+
+1. What was inspected.
+2. What privacy features were implemented.
+3. What legal pages were created.
+4. What Firebase security improvements were made.
+5. What authentication protections were added.
+6. What account deletion functionality was implemented.
+7. What data export functionality was implemented.
+8. What automated security tests were performed.
+9. Which tests passed.
+10. Which tests failed.
+11. Which configuration steps remain.
+12. Which legal details require owner input.
+13. Any remaining security risks.
+
+Provide the exact file paths of all new and modified files.
+
+Do not claim the application is fully secure or legally compliant simply because the implementation is finished.
+
+## FINAL OBJECTIVE
+
+Transform ToneTrail into a professionally structured music application with:
+
+- A real Privacy Policy.
+- Real Terms of Service.
+- Proper Firebase security.
+- Private-by-default user data.
+- Optional, controlled sharing.
+- User-controlled privacy settings.
+- Data export.
+- Complete account deletion.
+- Security documentation.
+- Automated security testing.
+- Clear legal information.
+
+Preserve ToneTrail's existing music experience and visual identity.
+
+The finished result should feel like a polished, trustworthy music platform rather than an application with a collection of legal documents bolted onto it.

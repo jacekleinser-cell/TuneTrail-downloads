@@ -1,0 +1,1782 @@
+
+Service details
+No changes made
+tunetrail
+Deployed from AI Studio 
+URL:
+https://tunetrail.ai.studio 
+(+2 more)
+Region:
+us-west1
+Update service 
+Updating service
+Failed. Details: The user-provided container failed to start and listen on the port defined provided by the PORT=3000 environment variable within the allocated timeout. This can happen when the container port is misconfigured or if the timeout is too short. The health check timeout can be extended. Logs for this revision might contain more information. Logs URL: Open Cloud Logging  For more troubleshooting guidance, see https://docs.cloud.google.com/run/docs/troubleshooting#container-failed-to-start 
+Routing traffic
+Failed. Details: The user-provided container failed to start and listen on the port defined provided by the PORT=3000 environment variable within the allocated timeout. This can happen when the container port is misconfigured or if the timeout is too short. The health check timeout can be extended. Logs for this revision might contain more information. Logs URL: Open Cloud Logging  For more troubleshooting guidance, see https://docs.cloud.google.com/run/docs/troubleshooting#container-failed-to-start 
+Observability
+Revision History
+Containers
+Networking
+Security
+Scaling
+Triggers
+Source
+YAML
+Metrics
+Logs
+SLOs
+Errors
+Cost
+Logs
+Severity
+Default
+Filter
+Severity
+Time
+Summary
+No older entries found matching the current filter.
+2026-12-22 12:49:51.741 MST
+
+Cloud Run
+
+CreateService
+
+us-west1:tunetrail
+
+ais-sa@emerald-hangar-csj…
+audit_log, method: "google.cloud.run.v2.Services.CreateService", principal_email: "ais-sa@emerald-hangar-csjh2.iam.gserviceaccount.com"
+2026-12-22 12:50:01.506 MST
+Starting new instance. Reason: DEPLOYMENT_ROLLOUT - Instance started due to traffic shifting between revisions due to deployment, traffic split adjustment, or deployment health check.
+2026-12-22 12:50:02.631 MST
+> react-example@0.0.0 start
+2026-12-22 12:50:02.631 MST
+> node server.ts
+2026-12-22 12:50:04.379 MST
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+2026-12-22 12:50:04.389 MST
+Server running on http://localhost:3000
+2026-12-22 12:50:04.390 MST
+STARTUP TCP probe succeeded after 2 attempts for container "app-container" on port 3000.
+2026-12-22 12:50:04.519 MST
+
+Cloud Run
+
+CreateService
+
+tunetrail-00001-lv8
+Ready condition status changed to True for Revision tunetrail-00001-lv8 with message: Deploying revision succeeded in 12.3s.
+2026-12-22 12:50:06.273 MST
+
+Cloud Run
+
+CreateService
+
+tunetrail
+Ready condition status changed to True for Service tunetrail.
+2026-12-22 12:50:26.543 MST
+
+Cloud Run
+
+CreateDomainMapping
+
+tunetrail.ai.studio
+Ready condition status changed to True for DomainMapping tunetrail.ai.studio.
+2026-12-22 12:52:17.123 MST
+
+GET
+
+200
+
+1.23 KiB
+
+14 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/
+2026-12-22 12:52:17.344 MST
+
+GET
+
+200
+
+1.01 MiB
+
+27 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-Dmp-3QIa.js
+2026-12-22 12:52:17.360 MST
+
+GET
+
+200
+
+70.25 KiB
+
+7 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-BP0z3DA4.css
+2026-12-22 12:52:18.293 MST
+
+GET
+
+200
+
+1.73 MiB
+
+32 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 12:52:18.502 MST
+
+GET
+
+200
+
+2.36 KiB
+
+7.194 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=&genres=&excludeIds=&limit=10
+2026-12-22 12:52:18.505 MST
+
+GET
+
+200
+
+462 B
+
+19 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/config
+2026-12-22 12:52:18.511 MST
+
+GET
+
+200
+
+1.97 KiB
+
+20 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/curated-playlists
+2026-12-22 12:52:18.512 MST
+
+GET
+
+200
+
+2.8 KiB
+
+7.915 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/discover?category=Trending
+2026-12-22 12:52:19.882 MST
+
+GET
+
+200
+
+1.23 KiB
+
+304 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/?coupert_at_worker=cd1409fd-0af0-4a8a-b779-325de543b2ab&coupert_at_probe=1
+2026-12-22 12:52:20.379 MST
+
+GET
+
+304
+
+216 B
+
+877 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-BP0z3DA4.css
+2026-12-22 12:52:20.393 MST
+
+GET
+
+304
+
+217 B
+
+885 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-Dmp-3QIa.js
+2026-12-22 12:52:21.509 MST
+
+GET
+
+304
+
+217 B
+
+402 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 12:52:21.514 MST
+
+GET
+
+304
+
+140 B
+
+398 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/curated-playlists
+2026-12-22 12:52:21.522 MST
+
+GET
+
+304
+
+140 B
+
+390 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/config
+2026-12-22 12:52:22.133 MST
+
+GET
+
+304
+
+217 B
+
+459 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 12:52:45.245 MST
+
+GET
+
+200
+
+2.36 KiB
+
+5.759 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Morgan+Wallen%2CRiley+Green%2CTyler+Childers%2CElla+Langley%2CHARDY%2CChris+Stapleton&genres=Country%2CRock%2CMetal&excludeIds=&limit=10
+2026-12-22 12:52:52.255 MST
+
+GET
+
+304
+
+217 B
+
+3 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 12:53:11.854 MST
+
+GET
+
+200
+
+2 KiB
+
+4.676 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Morgan+Wallen%2CRiley+Green%2CTyler+Childers%2CElla+Langley%2CHARDY&genres=Country%2CRock%2CMetal&excludeIds=&limit=8
+2026-12-22 12:53:21.162 MST
+
+GET
+
+200
+
+2.46 KiB
+
+3.029 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Release%2CMorgan+Wallen%2CRiley+Green%2CTyler+Childers%2CElla+Langley%2CHARDY&genres=Country%2CRock%2CMetal&excludeIds=RKPheMpH73A&limit=10
+2026-12-22 12:53:29.944 MST
+
+GET
+
+200
+
+2.41 KiB
+
+3.199 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Zach+Bryan%2CRelease%2CMorgan+Wallen%2CRiley+Green%2CTyler+Childers%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=nhR-Ka-aKUs%2CRKPheMpH73A&limit=10
+2026-12-22 12:53:32.268 MST
+
+GET
+
+200
+
+2.2 KiB
+
+878 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Morgan+Wallen%2CZach+Bryan%2CRelease%2CRiley+Green%2CTyler+Childers%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=cLnl73R9gMc%2CnhR-Ka-aKUs%2CRKPheMpH73A&limit=10
+2026-12-22 12:53:36.255 MST
+
+GET
+
+200
+
+2.85 KiB
+
+5 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/discover?category=Country
+2026-12-22 12:53:39.109 MST
+
+GET
+
+200
+
+2.25 KiB
+
+3.827 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CMorgan+Wallen%2CZach+Bryan%2CRelease%2CRiley+Green%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=LjftvOLs0Y0%2CcLnl73R9gMc%2CnhR-Ka-aKUs%2CRKPheMpH73A&limit=10
+2026-12-22 12:53:39.888 MST
+
+GET
+
+200
+
+2.39 KiB
+
+5 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Chris+Stapleton%2CTyler+Childers%2CMorgan+Wallen%2CZach+Bryan%2CRiley+Green%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc%2CnhR-Ka-aKUs%2CRKPheMpH73A&limit=10
+2026-12-22 12:53:41.426 MST
+
+GET
+
+200
+
+2.46 KiB
+
+3.464 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Zach+Bryan%2CChris+Stapleton%2CTyler+Childers%2CMorgan+Wallen%2CRiley+Green%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=Kdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc%2CnhR-Ka-aKUs%2CRKPheMpH73A&limit=10
+2026-12-22 12:53:42.207 MST
+
+GET
+
+200
+
+2.47 KiB
+
+1.519 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CChris+Stapleton%2CMorgan+Wallen%2CRiley+Green%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=lhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc%2CnhR-Ka-aKUs&limit=10
+2026-12-22 12:53:42.900 MST
+
+GET
+
+200
+
+2.4 KiB
+
+38 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CRiley+Green%2CChris+Stapleton%2CMorgan+Wallen%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=OkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 12:53:45.440 MST
+
+GET
+
+200
+
+2.02 KiB
+
+1.27 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Morgan+Wallen%2CRiley+Green%2CTyler+Childers%2CElla+Langley%2CHARDY&genres=Country%2CRock%2CMetal&excludeIds=&limit=8
+2026-12-22 12:53:58.028 MST
+
+GET
+
+200
+
+357 B
+
+39 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/suggestions?q=wor
+2026-12-22 12:53:58.277 MST
+
+GET
+
+200
+
+385 B
+
+17 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/suggestions?q=wors
+2026-12-22 12:53:58.745 MST
+
+GET
+
+200
+
+410 B
+
+16 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/suggestions?q=worst
+2026-12-22 12:53:59.562 MST
+
+GET
+
+200
+
+491 B
+
+16 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/suggestions?q=worst%20way
+2026-12-22 12:53:59.602 MST
+
+GET
+
+200
+
+4.93 KiB
+
+4.008 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/search?q=worst%20way
+2026-12-22 12:53:59.606 MST
+YouTube Search: Searching for "worst way"...
+2026-12-22 12:53:59.656 MST
+
+GET
+
+200
+
+209 B
+
+1.35 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/albums?q=worst%20way
+2026-12-22 12:54:37.102 MST
+
+GET
+
+200
+
+2.47 KiB
+
+3 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CRelease%2CRiley+Green%2CMorgan+Wallen%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=RKPheMpH73A%2COkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 12:54:38.003 MST
+
+GET
+
+304
+
+217 B
+
+3 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 12:54:39.925 MST
+
+GET
+
+200
+
+2.49 KiB
+
+3 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CRelease%2CRiley+Green%2CMorgan+Wallen%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=Ki4VJCsF0qk%2CRKPheMpH73A%2COkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 16:21:16.325 MST
+
+GET
+
+200
+
+1.23 KiB
+
+2.579 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/
+2026-12-22 16:21:16.354 MST
+Starting new instance. Reason: AUTOSCALING - Instance started due to configured scaling factors (e.g. CPU utilization, request throughput, etc.) or no existing capacity for current traffic.
+2026-12-22 16:21:17.349 MST
+> react-example@0.0.0 start
+2026-12-22 16:21:17.349 MST
+> node server.ts
+2026-12-22 16:21:18.886 MST
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+2026-12-22 16:21:18.897 MST
+Server running on http://localhost:3000
+2026-12-22 16:21:18.898 MST
+STARTUP TCP probe succeeded after 2 attempts for container "app-container" on port 3000.
+2026-12-22 16:21:19.202 MST
+
+GET
+
+304
+
+216 B
+
+4 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-BP0z3DA4.css
+2026-12-22 16:21:19.204 MST
+
+GET
+
+304
+
+217 B
+
+3 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-Dmp-3QIa.js
+2026-12-22 16:21:19.480 MST
+
+GET
+
+304
+
+217 B
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:21:19.607 MST
+
+GET
+
+200
+
+2.46 KiB
+
+8.828 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CRelease%2CRiley+Green%2CMorgan+Wallen%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=Ki4VJCsF0qk%2CRKPheMpH73A%2COkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 16:21:19.608 MST
+
+GET
+
+304
+
+140 B
+
+25 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/config
+2026-12-22 16:21:19.615 MST
+
+GET
+
+304
+
+140 B
+
+19 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/curated-playlists
+2026-12-22 16:21:19.620 MST
+
+GET
+
+200
+
+2.76 KiB
+
+13.243 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/discover?category=Trending
+2026-12-22 16:21:20.514 MST
+
+GET
+
+200
+
+1.23 KiB
+
+970 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/?coupert_at_worker=3d9e4b84-8482-46cd-a247-c3940961eefb&coupert_at_probe=1
+2026-12-22 16:21:21.682 MST
+
+GET
+
+304
+
+216 B
+
+605 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-BP0z3DA4.css
+2026-12-22 16:21:21.689 MST
+
+GET
+
+304
+
+217 B
+
+599 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-Dmp-3QIa.js
+2026-12-22 16:21:22.489 MST
+
+GET
+
+304
+
+217 B
+
+799 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:21:22.504 MST
+
+GET
+
+304
+
+140 B
+
+785 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/config
+2026-12-22 16:21:22.505 MST
+
+GET
+
+304
+
+140 B
+
+784 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/curated-playlists
+2026-12-22 16:21:28.631 MST
+
+GET
+
+200
+
+2.49 KiB
+
+8.97 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CRelease%2CRiley+Green%2CMorgan+Wallen%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=Ki4VJCsF0qk%2CRKPheMpH73A%2COkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 16:21:28.839 MST
+
+GET
+
+304
+
+217 B
+
+2.335 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:21:36.579 MST
+
+GET
+
+200
+
+521 B
+
+1.086 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/suggestions?q=Gin%2C%20Smoke%2C%20Lies
+2026-12-22 16:21:36.891 MST
+
+GET
+
+200
+
+5.3 KiB
+
+3.482 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/search?q=Gin%2C%20Smoke%2C%20Lies
+2026-12-22 16:21:36.893 MST
+
+GET
+
+200
+
+1.63 KiB
+
+2.584 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/albums?q=Gin%2C%20Smoke%2C%20Lies
+2026-12-22 16:21:36.901 MST
+YouTube Search: Searching for "Gin, Smoke, Lies"...
+2026-12-22 16:21:37.797 MST
+
+GET
+
+200
+
+2.45 KiB
+
+5.47 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CRelease%2CRiley+Green%2CMorgan+Wallen%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=Ki4VJCsF0qk%2CRKPheMpH73A%2COkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 16:21:43.489 MST
+
+GET
+
+200
+
+1.96 KiB
+
+1.596 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CRelease%2CRiley+Green%2CMorgan+Wallen%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=Ki4VJCsF0qk%2CRKPheMpH73A%2COkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 16:21:44.346 MST
+
+GET
+
+200
+
+2.48 KiB
+
+2.039 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CRelease%2CRiley+Green%2CMorgan+Wallen%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=R6CrBNWSzuU%2CKi4VJCsF0qk%2CRKPheMpH73A%2COkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 16:21:45.266 MST
+
+GET
+
+200
+
+2.51 KiB
+
+2.771 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CRelease%2CRiley+Green%2CMorgan+Wallen%2CElla+Langley&genres=Country%2CRock%2CMetal&excludeIds=Ki4VJCsF0qk%2CRKPheMpH73A%2COkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 16:22:32.169 MST
+
+GET
+
+200
+
+2.49 KiB
+
+1.37 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Tyler+Childers%2CZach+Bryan%2CTurnpike+Troubadours%2CRelease%2CMorgan+Wallen%2CRiley+Green&genres=Country%2CRock%2CMetal&excludeIds=Ki4VJCsF0qk%2CR6CrBNWSzuU%2CRKPheMpH73A%2COkktfeAR-Rk%2ClhvpA46e0wk%2CKdn-TOF4z0I%2C8e7S8l4s1OM%2CLjftvOLs0Y0%2CcLnl73R9gMc&limit=10
+2026-12-22 16:25:47.671 MST
+
+GET
+
+200
+
+2.45 KiB
+
+2.328 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Turnpike+Troubadours%2CTyler+Childers%2CZach+Bryan%2CRelease%2CMorgan+Wallen%2CRiley+Green&genres=Country%2CRock%2CMetal&excludeIds=Ki4VJCsF0qk%2CR6CrBNWSzuU%2CRKPheMpH73A%2CKi4VJCsF0qk%2CnhR-Ka-aKUs%2CRKPheMpH73A&limit=10
+2026-12-22 16:25:52.421 MST
+
+GET
+
+200
+
+2.05 KiB
+
+2.731 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Kacey+Musgraves%2CGojira%2CCody+Johnson%2CTurnpike+Troubadours&genres=Country%2CRock%2CMetal&excludeIds=9vlnmaB4Ltw%2CA77sFIxiRQ0%2CDzjBaozN7fA%2CKi4VJCsF0qk&limit=8
+2026-12-22 16:26:01.962 MST
+
+GET
+
+200
+
+1.92 KiB
+
+1.214 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Morgan+Wallen%2CRiley+Green%2CTyler+Childers%2CElla+Langley%2CHARDY&genres=Country%2CRock%2CMetal&excludeIds=&limit=8
+2026-12-22 16:26:19.260 MST
+
+GET
+
+200
+
+1.23 KiB
+
+4 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/
+2026-12-22 16:26:19.490 MST
+
+GET
+
+200
+
+70.25 KiB
+
+9 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-BP0z3DA4.css
+2026-12-22 16:26:19.504 MST
+
+GET
+
+200
+
+1.01 MiB
+
+24 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-Dmp-3QIa.js
+2026-12-22 16:26:20.374 MST
+
+GET
+
+200
+
+1.73 MiB
+
+40 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:26:20.390 MST
+
+GET
+
+200
+
+1.97 KiB
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/curated-playlists
+2026-12-22 16:26:20.391 MST
+
+GET
+
+200
+
+2.14 KiB
+
+1.464 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=&genres=&excludeIds=&limit=10
+2026-12-22 16:26:20.393 MST
+
+GET
+
+200
+
+462 B
+
+3 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/config
+2026-12-22 16:26:20.393 MST
+
+GET
+
+200
+
+2.76 KiB
+
+1.463 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/discover?category=Trending
+2026-12-22 16:26:20.603 MST
+
+GET
+
+304
+
+217 B
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:26:20.807 MST
+
+GET
+
+304
+
+217 B
+
+1 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:26:22.049 MST
+
+GET
+
+200
+
+2.14 KiB
+
+3 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=&genres=&excludeIds=&limit=10
+2026-12-22 16:27:04.319 MST
+
+GET
+
+200
+
+2.89 KiB
+
+4.82 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/discover?category=Country
+2026-12-22 16:27:06.477 MST
+
+GET
+
+304
+
+140 B
+
+1.433 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/discover?category=Trending
+2026-12-22 16:27:23.082 MST
+
+GET
+
+200
+
+1.98 KiB
+
+3.285 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Zach+Bryan%2CGreen+Day&genres=Country%2CRock%2CMetal&excludeIds=Kdn-TOF4z0I%2CAjxn0PKbv7I&limit=8
+2026-12-22 16:27:26.569 MST
+
+GET
+
+200
+
+1.93 KiB
+
+1.176 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Zach+Bryan%2CGreen+Day&genres=Country%2CRock%2CMetal&excludeIds=Kdn-TOF4z0I%2CAjxn0PKbv7I&limit=8
+2026-12-22 16:27:27.943 MST
+
+GET
+
+200
+
+1.99 KiB
+
+1.418 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Zach+Bryan%2CGreen+Day&genres=Country%2CRock%2CMetal&excludeIds=Kdn-TOF4z0I%2CAjxn0PKbv7I&limit=8
+2026-12-22 16:27:37.244 MST
+
+GET
+
+304
+
+217 B
+
+4 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:27:49.867 MST
+
+GET
+
+200
+
+1.96 KiB
+
+2.679 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Morgan+Wallen%2CRiley+Green%2CTyler+Childers%2CElla+Langley%2CHARDY&genres=Country%2CRock%2CMetal&excludeIds=&limit=8
+2026-12-22 16:28:03.845 MST
+
+GET
+
+200
+
+1.96 KiB
+
+1.256 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Zach+Bryan%2CElla+Langley%2CArctic+Monkeys%2CTyler+Childers%2CChris+Stapleton&genres=Country%2CRock%2CMetal&excludeIds=qWQzroxp03U%2CneFb708-A0Y%2CJn6-TItCazo%2Cyxfo4Jfpc-c%2Cfq15HXc6pmw%2CCOKyPYTzppY%2CgGdGFtwCNBE%2Cbh0vMfbncgo&limit=8
+2026-12-22 16:29:46.242 MST
+
+GET
+
+304
+
+214 B
+
+3 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/
+2026-12-22 16:29:46.454 MST
+
+GET
+
+304
+
+216 B
+
+1 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-BP0z3DA4.css
+2026-12-22 16:29:46.471 MST
+
+GET
+
+304
+
+217 B
+
+1 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-Dmp-3QIa.js
+2026-12-22 16:29:46.722 MST
+
+GET
+
+304
+
+140 B
+
+1 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/curated-playlists
+2026-12-22 16:29:46.723 MST
+
+GET
+
+304
+
+217 B
+
+1 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:29:46.726 MST
+
+GET
+
+304
+
+140 B
+
+1 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/config
+2026-12-22 16:29:46.732 MST
+
+GET
+
+200
+
+2.73 KiB
+
+6.507 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/discover?category=Trending
+2026-12-22 16:29:46.745 MST
+
+GET
+
+200
+
+2.35 KiB
+
+6.494 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=&genres=&excludeIds=&limit=10
+2026-12-22 16:29:46.925 MST
+
+GET
+
+304
+
+217 B
+
+14 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:29:47.130 MST
+
+GET
+
+304
+
+217 B
+
+8 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:45:40.224 MST
+
+Cloud Run
+
+UpdateService
+
+us-west1:tunetrail
+
+ais-sa@emerald-hangar-csj…
+audit_log, method: "google.cloud.run.v2.Services.UpdateService", principal_email: "ais-sa@emerald-hangar-csjh2.iam.gserviceaccount.com"
+2026-12-22 16:45:55.452 MST
+Starting new instance. Reason: DEPLOYMENT_ROLLOUT - Instance started due to traffic shifting between revisions due to deployment, traffic split adjustment, or deployment health check.
+2026-12-22 16:45:57.006 MST
+> react-example@0.0.0 start
+2026-12-22 16:45:57.006 MST
+> node server.ts
+2026-12-22 16:45:59.627 MST
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+2026-12-22 16:45:59.641 MST
+Server running on http://localhost:3000
+2026-12-22 16:45:59.642 MST
+STARTUP TCP probe succeeded after 3 attempts for container "app-container" on port 3000.
+2026-12-22 16:45:59.730 MST
+
+Cloud Run
+
+UpdateService
+
+tunetrail-00002-5dm
+Ready condition status changed to True for Revision tunetrail-00002-5dm with message: Deploying revision succeeded in 18.91s.
+2026-12-22 16:46:01.640 MST
+
+GET
+
+200
+
+1.23 KiB
+
+111 ms
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/
+2026-12-22 16:46:01.747 MST
+
+GET
+
+200
+
+1.23 KiB
+
+317 ms
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/
+2026-12-22 16:46:01.884 MST
+
+GET
+
+200
+
+81.94 KiB
+
+192 ms
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/index-DHOin8LH.css
+2026-12-22 16:46:01.950 MST
+
+GET
+
+200
+
+1.07 MiB
+
+220 ms
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/index-D_kq2o9h.js
+2026-12-22 16:46:02.172 MST
+
+GET
+
+200
+
+81.94 KiB
+
+4 ms
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/index-DHOin8LH.css
+2026-12-22 16:46:02.223 MST
+
+GET
+
+200
+
+1.07 MiB
+
+127 ms
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/index-D_kq2o9h.js
+2026-12-22 16:46:02.234 MST
+
+Cloud Run
+
+UpdateService
+
+tunetrail
+Ready condition status changed to True for Service tunetrail.
+2026-12-22 16:46:02.830 MST
+
+GET
+
+200
+
+1.73 MiB
+
+265 ms
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:46:02.836 MST
+
+GET
+
+200
+
+462 B
+
+7 ms
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/api/config
+2026-12-22 16:46:02.836 MST
+
+GET
+
+200
+
+3.8 KiB
+
+8 ms
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/api/curated-playlists
+2026-12-22 16:46:02.898 MST
+
+GET
+
+200
+
+2.8 KiB
+
+19.223 s
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/api/discover?category=Trending
+2026-12-22 16:46:02.903 MST
+
+GET
+
+200
+
+2.38 KiB
+
+25.55 s
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/api/recommendations?artists=&genres=&excludeIds=&limit=10
+2026-12-22 16:46:02.912 MST
+
+GET
+
+200
+
+1.73 MiB
+
+415 ms
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:46:02.944 MST
+
+GET
+
+200
+
+2.8 KiB
+
+19.177 s
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/api/discover?category=Trending
+2026-12-22 16:46:02.944 MST
+
+GET
+
+200
+
+462 B
+
+23 ms
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/api/config
+2026-12-22 16:46:02.944 MST
+
+GET
+
+200
+
+2.32 KiB
+
+25.512 s
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/api/recommendations?artists=&genres=&excludeIds=&limit=10
+2026-12-22 16:46:02.951 MST
+
+GET
+
+200
+
+3.8 KiB
+
+47 ms
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/api/curated-playlists
+2026-12-22 16:46:03.178 MST
+
+GET
+
+304
+
+217 B
+
+120 ms
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:46:03.376 MST
+
+GET
+
+304
+
+217 B
+
+24 ms
+
+Chrome 151.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:46:03.387 MST
+
+GET
+
+304
+
+217 B
+
+14 ms
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:46:03.461 MST
+
+GET
+
+304
+
+217 B
+
+37 ms
+
+Chrome 150.0.0.0
+https://tunetrail-cf4vgj47yq-uw.a.run.app/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:47:58.756 MST
+
+GET
+
+200
+
+1.23 KiB
+
+31 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/
+2026-12-22 16:47:59.027 MST
+
+GET
+
+200
+
+81.94 KiB
+
+4 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-DHOin8LH.css
+2026-12-22 16:47:59.030 MST
+
+GET
+
+200
+
+1.07 MiB
+
+8 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-D_kq2o9h.js
+2026-12-22 16:47:59.983 MST
+
+GET
+
+200
+
+1.73 MiB
+
+29 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:48:00.129 MST
+
+GET
+
+200
+
+3.8 KiB
+
+5 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/curated-playlists
+2026-12-22 16:48:00.130 MST
+
+GET
+
+304
+
+140 B
+
+7 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/config
+2026-12-22 16:48:00.144 MST
+
+GET
+
+200
+
+2.8 KiB
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/discover?category=Trending
+2026-12-22 16:48:00.145 MST
+
+GET
+
+200
+
+2.42 KiB
+
+5.038 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Turnpike+Troubadours%2CZach+Bryan%2CTyler+Childers%2CRelease%2CMorgan+Wallen%2CRiley+Green&genres=Country%2CRock%2CMetal&excludeIds=Ki4VJCsF0qk%2CR6CrBNWSzuU%2CRKPheMpH73A%2CRKPheMpH73A%2CKi4VJCsF0qk%2CnhR-Ka-aKUs&limit=10
+2026-12-22 16:48:01.363 MST
+
+GET
+
+304
+
+217 B
+
+824 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:48:07.800 MST
+
+GET
+
+200
+
+1.23 KiB
+
+5 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/
+2026-12-22 16:48:08.036 MST
+
+GET
+
+200
+
+1.07 MiB
+
+9 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-D_kq2o9h.js
+2026-12-22 16:48:08.042 MST
+
+GET
+
+200
+
+81.94 KiB
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-DHOin8LH.css
+2026-12-22 16:48:09.135 MST
+
+GET
+
+304
+
+140 B
+
+4 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/config
+2026-12-22 16:48:09.136 MST
+
+GET
+
+200
+
+1.73 MiB
+
+12 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:48:09.145 MST
+
+GET
+
+200
+
+2.32 KiB
+
+1 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=&genres=&excludeIds=&limit=10
+2026-12-22 16:48:09.148 MST
+
+GET
+
+200
+
+3.8 KiB
+
+1 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/curated-playlists
+2026-12-22 16:48:09.159 MST
+
+GET
+
+200
+
+2.8 KiB
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/discover?category=Trending
+2026-12-22 16:48:09.361 MST
+
+GET
+
+304
+
+217 B
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:48:13.897 MST
+
+GET
+
+304
+
+217 B
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:48:44.725 MST
+
+GET
+
+200
+
+2.12 KiB
+
+1.335 s
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/api/recommendations?artists=Zach+Bryan%2CElla+Langley%2CArctic+Monkeys%2CTyler+Childers%2CChris+Stapleton&genres=Country%2CRock%2CMetal&excludeIds=qWQzroxp03U%2CneFb708-A0Y%2CJn6-TItCazo%2Cyxfo4Jfpc-c%2Cfq15HXc6pmw%2CCOKyPYTzppY%2CgGdGFtwCNBE%2Cbh0vMfbncgo%2CLjftvOLs0Y0&limit=8
+2026-12-22 16:48:48.830 MST
+
+GET
+
+304
+
+217 B
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/aistudio/image_8d52e57c.png
+2026-12-22 16:48:51.460 MST
+
+GET
+
+304
+
+214 B
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/
+2026-12-22 16:48:51.693 MST
+
+GET
+
+304
+
+217 B
+
+2 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-D_kq2o9h.js
+2026-12-22 16:48:51.708 MST
+
+GET
+
+304
+
+216 B
+
+1 ms
+
+Chrome 158.0.0.0
+https://tunetrail.ai.studio/assets/index-DHOin8LH.css
+Loading... Scanned up to 12/22/26, 11:42 PM.

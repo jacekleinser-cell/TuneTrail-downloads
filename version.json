@@ -1,0 +1,20 @@
+{
+  "version": "1.0.11",
+  "releasedAt": "2026-12-31",
+  "releaseNotes": "Monetization, Security & Performance Update: removed all sponsorships, ads, and affiliate systems; kept Tune Trail Plus ($3.99/mo, $39.99/yr) with Payments coming soon status and zero-card server-side webhook preparation; deployed read-only /subscriptions/{userId} Firestore rules; fixed Karaoke audio echo/auto-stop and monotonic lyric sweep; added daily/visit featured song rotation, updated mobile nav order, and lazy-loaded secondary views.",
+  "apkUrl": "https://github.com/jacekleinser-cell/TuneTrail-downloads/releases/latest/download/TuneTrail-Android.apk",
+  "ipaUrl": "https://github.com/jacekleinser-cell/TuneTrail-downloads/releases/latest/download/TuneTrail-iOS.ipa",
+  "releaseUrl": "https://github.com/jacekleinser-cell/TuneTrail-downloads/releases/latest",
+  "androidInstructions": [
+    "Download TuneTrail-Android.apk using the button above.",
+    "Open the downloaded APK from your notifications or Files app.",
+    "If prompted, allow your browser or Files app to install unknown apps.",
+    "Tap Install (or Update) — your saved library stays intact."
+  ],
+  "iosInstructions": [
+    "Download TuneTrail-iOS.ipa using the button above.",
+    "Open AltStore, SideStore, or Sideloadly on your iPhone or computer.",
+    "Select TuneTrail-iOS.ipa to install or refresh over your existing copy.",
+    "On first install, trust the developer profile in Settings -> General -> VPN & Device Management."
+  ]
+}

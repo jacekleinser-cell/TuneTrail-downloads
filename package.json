@@ -1,0 +1,9 @@
+{
+  "name": "tunetrail-downloads",
+  "private": true,
+  "version": "1.0.11",
+  "type": "module",
+  "scripts": {
+    "build": "echo Prebuilt Tune Trail dist/ bundle ready."
+  }
+}
