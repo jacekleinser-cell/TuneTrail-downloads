@@ -1,0 +1,253 @@
+name: Build Tune Trail Mobile Releases (APK & IPA)
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  build-android:
+    name: Build Android APK
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      CAPACITOR_SERVER_URL: ${{ vars.APP_SERVER_URL || '' }}
+    steps:
+      - name: Checkout prebuilt bundle
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+
+      - name: Setup Java 21
+        uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4.9.1
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Apply APP_SERVER_URL to capacitor.config.json
+        run: |
+          if [ -n "$CAPACITOR_SERVER_URL" ]; then
+            node -e "const fs=require('fs');const p='capacitor.config.json';const c=JSON.parse(fs.readFileSync(p,'utf8'));c.server={...c.server,url:process.env.CAPACITOR_SERVER_URL.trim(),cleartext:false};fs.writeFileSync(p,JSON.stringify(c,null,2)+'\n');"
+          fi
+
+      - name: Install Capacitor & sync Android from prebuilt dist/
+        run: |
+          npm install --no-save @capacitor/core@8.7.2 @capacitor/cli@8.7.2 @capacitor/android@8.7.2 @capacitor/filesystem@8.1.7 @capacitor/status-bar@8.0.6
+          npx cap add android || true
+          npx cap sync android
+
+      - name: Apply TuneTrail Android native patches (downloads plugin + fullscreen)
+        run: node mobile/patch-native.mjs android
+
+      - name: Apply Tune Trail icon for Android
+        run: |
+          mkdir -p android/app/src/main/res/mipmap-xxxhdpi
+          if [ -f public/pwa-512x512.png ]; then
+            cp public/pwa-512x512.png android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+            cp public/pwa-512x512.png android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
+          fi
+
+      - name: Build APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Package TuneTrail-Android.apk
+        run: |
+          mkdir -p out
+          cp android/app/build/outputs/apk/debug/app-debug.apk out/TuneTrail-Android.apk
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: TuneTrail-Android-apk
+          path: out/TuneTrail-Android.apk
+
+  build-ios:
+    name: Build iOS IPA (unsigned sideload)
+    runs-on: macos-latest
+    permissions:
+      contents: read
+    env:
+      CAPACITOR_SERVER_URL: ${{ vars.APP_SERVER_URL || '' }}
+    steps:
+      - name: Checkout prebuilt bundle
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+
+      - name: Apply APP_SERVER_URL to capacitor.config.json
+        run: |
+          if [ -n "$CAPACITOR_SERVER_URL" ]; then
+            node -e "const fs=require('fs');const p='capacitor.config.json';const c=JSON.parse(fs.readFileSync(p,'utf8'));c.server={...c.server,url:process.env.CAPACITOR_SERVER_URL.trim(),cleartext:false};fs.writeFileSync(p,JSON.stringify(c,null,2)+'\n');"
+          fi
+
+      - name: Install Capacitor & sync iOS from prebuilt dist/
+        run: |
+          npm install --no-save @capacitor/core@8.7.2 @capacitor/cli@8.7.2 @capacitor/ios@8.7.2 @capacitor/filesystem@8.1.7 @capacitor/status-bar@8.0.6
+          npx cap add ios || true
+          npx cap sync ios
+
+      - name: Configure Tune Trail icon, fullscreen, Files folder & background audio in Info.plist
+        run: |
+          node mobile/patch-native.mjs ios
+          PLIST="ios/App/App/Info.plist"
+          /usr/libexec/PlistBuddy -c "Add :UIBackgroundModes array" "$PLIST" 2>/dev/null || true
+          /usr/libexec/PlistBuddy -c "Add :UIBackgroundModes:0 string audio" "$PLIST" 2>/dev/null || \
+            /usr/libexec/PlistBuddy -c "Set :UIBackgroundModes:0 audio" "$PLIST"
+          APP_VER=$(node -p "require('./package.json').version")
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $APP_VER" "$PLIST" 2>/dev/null || \
+            /usr/libexec/PlistBuddy -c "Add :CFBundleShortVersionString string $APP_VER" "$PLIST"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $APP_VER" "$PLIST" 2>/dev/null || \
+            /usr/libexec/PlistBuddy -c "Add :CFBundleVersion string $APP_VER" "$PLIST"
+          APPICON_DIR="ios/App/App/Assets.xcassets/AppIcon.appiconset"
+          if [ -d "$APPICON_DIR" ] && [ -f public/pwa-512x512.png ]; then
+            sips -z 1024 1024 public/pwa-512x512.png --out "$APPICON_DIR/AppIcon-512@2x.png" >/dev/null
+          fi
+
+      - name: Build unsigned iOS IPA
+        run: |
+          mkdir -p build_ios out Payload
+          if [ -d "ios/App/App.xcworkspace" ]; then
+            TARGET_FLAG="-workspace ios/App/App.xcworkspace"
+          else
+            TARGET_FLAG="-project ios/App/App.xcodeproj"
+          fi
+          xcodebuild \
+            $TARGET_FLAG \
+            -scheme App \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build_ios \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            ENABLE_BITCODE=NO \
+            clean build
+          APP_PATH=$(find build_ios/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          if [ -z "$APP_PATH" ]; then
+            echo "ERROR: Built .app bundle not found"
+            exit 1
+          fi
+          cp -R "$APP_PATH" Payload/App.app
+          zip -qry out/TuneTrail-iOS.ipa Payload
+          rm -rf Payload
+          ls -lh out/TuneTrail-iOS.ipa
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: TuneTrail-iOS-ipa
+          path: out/TuneTrail-iOS.ipa
+
+  publish-latest-release:
+    name: Publish single "latest" release
+    needs: [build-android, build-ios]
+    if: always() && (needs.build-android.result == 'success' || needs.build-ios.result == 'success')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout manifest
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Download Android APK artifact
+        if: needs.build-android.result == 'success'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: TuneTrail-Android-apk
+          path: release-assets
+
+      - name: Download iOS IPA artifact
+        if: needs.build-ios.result == 'success'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: TuneTrail-iOS-ipa
+          path: release-assets
+
+      - name: Copy version.json manifest
+        run: |
+          mkdir -p release-assets
+          cp version.json release-assets/version.json
+
+      - name: Update single "latest" GitHub release
+        run: |
+          APP_VER=$(node -p "require('./package.json').version")
+          ASSETS=()
+          [ -f release-assets/TuneTrail-Android.apk ] && ASSETS+=(release-assets/TuneTrail-Android.apk)
+          [ -f release-assets/TuneTrail-iOS.ipa ] && ASSETS+=(release-assets/TuneTrail-iOS.ipa)
+          ASSETS+=(release-assets/version.json)
+          upload_assets() {
+            for attempt in 1 2 3 4; do
+              if gh release upload latest "${ASSETS[@]}" --repo "${{ github.repository }}" --clobber; then
+                return 0
+              fi
+              echo "Release asset upload attempt ${attempt} failed; retrying in 15s..."
+              sleep 15
+            done
+            return 1
+          }
+          if gh release view latest --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            if ! upload_assets; then
+              echo "Upload retries exhausted; recreating release with fresh assets"
+              gh release delete latest --repo "${{ github.repository }}" --yes --cleanup-tag || true
+              gh release create latest "${ASSETS[@]}" \
+                --repo "${{ github.repository }}" \
+                --title "Tune Trail Latest (v${APP_VER})" \
+                --notes "Latest Tune Trail Android (.apk) and iOS (.ipa) direct downloads." \
+                --latest
+            fi
+            for attempt in 1 2 3 4 5; do
+              if gh release edit latest \
+                --repo "${{ github.repository }}" \
+                --title "Tune Trail Latest (v${APP_VER})" \
+                --notes "Latest Tune Trail Android (.apk) and iOS (.ipa) direct downloads." \
+                --latest; then
+                break
+              fi
+              echo "Release edit attempt ${attempt} failed; retrying in 15s..."
+              sleep 15
+            done
+          else
+            for attempt in 1 2 3; do
+              if gh release create latest "${ASSETS[@]}" \
+                --repo "${{ github.repository }}" \
+                --title "Tune Trail Latest (v${APP_VER})" \
+                --notes "Latest Tune Trail Android (.apk) and iOS (.ipa) direct downloads." \
+                --latest; then
+                break
+              fi
+              echo "Release create attempt ${attempt} failed; retrying in 15s..."
+              sleep 15
+            done
+          fi
+          ASSET_NAMES=$(gh release view latest --repo "${{ github.repository }}" --json assets --jq '[.assets[].name] | sort | join(",")')
+          if ! echo "$ASSET_NAMES" | grep -q "version.json"; then
+            echo "ERROR: latest release is missing version.json"
+            exit 1
+          fi
+          if [ "${{ needs.build-android.result }}" = "success" ] && ! echo "$ASSET_NAMES" | grep -q "TuneTrail-Android.apk"; then
+            echo "ERROR: latest release is missing TuneTrail-Android.apk"
+            exit 1
+          fi
+          if [ "${{ needs.build-ios.result }}" = "success" ] && ! echo "$ASSET_NAMES" | grep -q "TuneTrail-iOS.ipa"; then
+            echo "ERROR: latest release is missing TuneTrail-iOS.ipa"
+            exit 1
+          fi

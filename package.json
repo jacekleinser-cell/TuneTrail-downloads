@@ -1,0 +1,14 @@
+{
+  "name": "tunetrail-downloads",
+  "private": true,
+  "version": "1.0.20",
+  "type": "module",
+  "scripts": {
+    "build": "echo Prebuilt Tune Trail dist/ bundle ready."
+  },
+  "dependencies": {
+    "@capacitor/core": "8.7.2",
+    "@capacitor/filesystem": "8.1.7",
+    "@capacitor/status-bar": "8.0.6"
+  }
+}

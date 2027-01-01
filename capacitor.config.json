@@ -1,0 +1,26 @@
+{
+  "appId": "com.tunetrail.app",
+  "appName": "Tune Trail",
+  "webDir": "dist",
+  "server": {
+    "cleartext": false,
+    "androidScheme": "https",
+    "iosScheme": "https"
+  },
+  "backgroundColor": "#0E0B09",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0E0B09",
+    "preferredContentMode": "mobile"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "backgroundColor": "#0E0B09",
+      "showSpinner": false,
+      "launchShowDuration": 0
+    },
+    "StatusBar": {
+      "overlaysWebView": false
+    }
+  }
+}

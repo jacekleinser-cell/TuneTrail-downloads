@@ -1,0 +1,20 @@
+{
+  "version": "1.0.20",
+  "releasedAt": "2027-01-01",
+  "releaseNotes": "Fix native downloads: absolute API URL for Capacitor HTTP (no protocol /api/download), register Filesystem/StatusBar plugins in APK/IPA, hover-only per-song download icon, iOS save fix.",
+  "apkUrl": "https://github.com/jacekleinser-cell/TuneTrail-downloads/releases/latest/download/TuneTrail-Android.apk",
+  "ipaUrl": "https://github.com/jacekleinser-cell/TuneTrail-downloads/releases/latest/download/TuneTrail-iOS.ipa",
+  "releaseUrl": "https://github.com/jacekleinser-cell/TuneTrail-downloads/releases/latest",
+  "androidInstructions": [
+    "Download TuneTrail-Android.apk using the button above.",
+    "Open the downloaded APK from your notifications or Files app.",
+    "If prompted, allow your browser or Files app to install unknown apps.",
+    "Tap Install (or Update) — your saved library stays intact."
+  ],
+  "iosInstructions": [
+    "Download TuneTrail-iOS.ipa using the button above.",
+    "Open AltStore, SideStore, or Sideloadly on your iPhone or computer.",
+    "Select TuneTrail-iOS.ipa to install or refresh over your existing copy.",
+    "On first install, trust the developer profile in Settings -> General -> VPN & Device Management."
+  ]
+}
